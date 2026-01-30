@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "model_168_path": "models\\lstm_168_state_dict.pt",
+  "model_24_path": "models\\lstm_24_state_dict.pt",
+  "scaler_168": "models\\scaler_168.pkl",
+  "scaler_24": "models\\scaler_24.pkl"
+}
