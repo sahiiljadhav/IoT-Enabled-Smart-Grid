@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+*.egg-info/
+*.log
+# Optional: ignore virtual env inside repo
+venv/
